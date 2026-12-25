@@ -1,0 +1,220 @@
+{
+  "catalog": [
+    {
+      "ean": "2000000000015",
+      "name": "Sabonete neutro 90 g"
+    },
+    {
+      "ean": "2000000000022",
+      "name": "Sabonete líquido 250 ml"
+    },
+    {
+      "ean": "2000000000039",
+      "name": "Sabonete vegetal 100 g"
+    },
+    {
+      "ean": "2000000000046",
+      "name": "Sabonete de aveia 90 g"
+    },
+    {
+      "ean": "2000000000053",
+      "name": "Shampoo suave 250 ml"
+    },
+    {
+      "ean": "2000000000060",
+      "name": "Shampoo suave 400 ml"
+    },
+    {
+      "ean": "2000000000077",
+      "name": "Hidratante suave 250 ml"
+    },
+    {
+      "ean": "2000000000084",
+      "name": "Escova macia"
+    }
+  ],
+  "inventory": [
+    {
+      "ean": "2000000000015",
+      "units": 5,
+      "price": 12.5,
+      "percentOff": 20
+    },
+    {
+      "ean": "2000000000022",
+      "units": 3,
+      "price": 18.9,
+      "promoPrice": 15.9
+    },
+    {
+      "ean": "2000000000046",
+      "units": 0,
+      "price": 8.5
+    },
+    {
+      "ean": "2000000000053",
+      "units": 2,
+      "price": 24.9
+    },
+    {
+      "ean": "2000000000060",
+      "units": 1,
+      "price": 34.9
+    },
+    {
+      "ean": "2000000000077",
+      "units": 0,
+      "price": 29.9
+    },
+    {
+      "ean": "2000000000084",
+      "units": 7,
+      "price": 9.9
+    }
+  ],
+  "runs": [
+    {
+      "query": "sabonete",
+      "candidates": [
+        "2000000000015",
+        "2000000000046",
+        "2000000000039",
+        "2000000000022"
+      ],
+      "inventoryLookups": 1,
+      "counts": {
+        "matched": 3,
+        "missing": 1,
+        "belowStock": 1,
+        "returned": 2
+      },
+      "visible": [
+        {
+          "ean": "2000000000015",
+          "units": 5,
+          "salePrice": 10
+        },
+        {
+          "ean": "2000000000022",
+          "units": 3,
+          "salePrice": 15.9
+        }
+      ]
+    },
+    {
+      "query": "sabonete liquido",
+      "candidates": [
+        "2000000000022",
+        "2000000000015",
+        "2000000000046",
+        "2000000000039"
+      ],
+      "inventoryLookups": 1,
+      "counts": {
+        "matched": 3,
+        "missing": 1,
+        "belowStock": 1,
+        "returned": 2
+      },
+      "visible": [
+        {
+          "ean": "2000000000022",
+          "units": 3,
+          "salePrice": 15.9
+        },
+        {
+          "ean": "2000000000015",
+          "units": 5,
+          "salePrice": 10
+        }
+      ]
+    },
+    {
+      "query": "2000000000022",
+      "candidates": [
+        "2000000000022"
+      ],
+      "inventoryLookups": 1,
+      "counts": {
+        "matched": 1,
+        "missing": 0,
+        "belowStock": 0,
+        "returned": 1
+      },
+      "visible": [
+        {
+          "ean": "2000000000022",
+          "units": 3,
+          "salePrice": 15.9
+        }
+      ]
+    },
+    {
+      "query": "2000000000046",
+      "candidates": [
+        "2000000000046"
+      ],
+      "inventoryLookups": 2,
+      "counts": {
+        "matched": 1,
+        "missing": 0,
+        "belowStock": 1,
+        "returned": 0
+      },
+      "visible": []
+    },
+    {
+      "query": "2000000000039",
+      "candidates": [
+        "2000000000039"
+      ],
+      "inventoryLookups": 1,
+      "counts": {
+        "matched": 0,
+        "missing": 1,
+        "belowStock": 0,
+        "returned": 0
+      },
+      "visible": []
+    },
+    {
+      "query": "inexistente",
+      "candidates": [],
+      "inventoryLookups": 0,
+      "counts": {
+        "matched": 0,
+        "missing": 0,
+        "belowStock": 0,
+        "returned": 0
+      },
+      "visible": []
+    }
+  ],
+  "text": [
+    {
+      "query": "shampoo suave 250 ml",
+      "candidates": [
+        "2000000000053",
+        "2000000000060"
+      ]
+    },
+    {
+      "query": "shampo suave 250 ml",
+      "candidates": [
+        "2000000000053",
+        "2000000000060"
+      ]
+    },
+    {
+      "query": "shampoo suave 400 ml",
+      "candidates": [
+        "2000000000060",
+        "2000000000053"
+      ]
+    },
+    {
+      "query": "inexistente 250 ml",
+      "candidates": []
+    }
+  ]
+}

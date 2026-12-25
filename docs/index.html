@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'"
+    />
+    <meta
+      name="description"
+      content="Como uma busca de produtos cruza códigos de barras, estoque e preços. Execuções locais com dados fictícios. A bilingual case study by Gabriel Takaki."
+    />
+    <title>Busca de produtos e ERP · Gabriel Takaki</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="home" href="https://github.com/Gabriel-takaki"
+        ><span class="mark" aria-hidden="true"></span> Gabriel Takaki</a
+      >
+      <nav>
+        <a
+          id="repo"
+          href="https://github.com/Gabriel-takaki/catalog-search-case-study"
+          >GitHub ↗</a
+        >
+        <a id="lang" href="?lang=en" hreflang="en">EN</a>
+      </nav>
+    </header>
+    <main>
+      <section class="intro">
+        <div class="kicker" id="kicker"></div>
+        <h1 id="title">Busca de produtos e ERP</h1>
+        <p id="lead"></p>
+      </section>
+      <div class="tabs" id="tabs" role="group"></div>
+      <section class="panel">
+        <div class="controls">
+          <span class="small" id="choose"></span>
+          <div id="switches" role="group"></div>
+        </div>
+        <div id="result" aria-live="polite" aria-atomic="true"></div>
+      </section>
+      <p class="note" id="note"></p>
+      <section class="method">
+        <div>
+          <h2 id="scope"></h2>
+          <p id="work"></p>
+        </div>
+        <div>
+          <h2 id="how"></h2>
+          <p id="setup"></p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a href="./runs.json" id="data">JSON ↗</a
+      ><a
+        id="method"
+        href="https://github.com/Gabriel-takaki/catalog-search-case-study"
+        >README ↗</a
+      >
+    </footer>
+    <noscript
+      >Ative JavaScript ou veja as execuções no
+      <a href="./runs.json">JSON</a>.</noscript
+    >
+  </body>
+</html>
